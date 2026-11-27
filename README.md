@@ -21,6 +21,7 @@
 👋 Hi, I'm **Aravind Raju** — a Data Analyst and AI enthusiast with a passion for building intelligent systems using Python, ML, and LLMs. I enjoy working on projects that combine data, automation, and impactful insights.
 
 - 🔭 Currently exploring **Generative AI**, **RAG-based chatbots**, and **scalable AI deployments**
+- 🧵 Building **[Loom](https://github.com/aravindraju98/loom)**, a desktop agent for local LLMs (Tauri + Rust + Preact)
 - 🛠️ Also building **browser extensions** and **desktop tools** that fix small everyday annoyances
 - 🏎️ Sim-racing fan — I wrote a telemetry-to-haptics app for Forza Horizon
 
@@ -30,6 +31,7 @@
 
 | Project | What it does | |
 |---|---|---|
+| 🧵 **[Loom](https://github.com/aravindraju98/loom)** | Local-LLM agent app: runs models on your own GPU via llama.cpp or PolyStrata, edits files with diff approvals and Cursor-style checkpoints, MCP tools, built-in evals | ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white) ![Preact](https://img.shields.io/badge/Preact-673AB8?style=flat-square&logo=preact&logoColor=white) |
 | 🏎️ **[Forza Telemetry Haptics](https://github.com/aravindraju98/Forza-Telemetry-Haptics)** | Turns Forza Horizon "Data Out" telemetry into controller rumble for XInput gamepads | [![Downloads](https://img.shields.io/github/downloads/aravindraju98/Forza-Telemetry-Haptics/total?style=flat-square&label=downloads&color=2ea44f)](https://github.com/aravindraju98/Forza-Telemetry-Haptics/releases) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
 | 🧩 **[chonkychunker](https://github.com/aravindraju98/chonkychunker)** | Semantic text chunker for LLMs, LangChain and vector databases (BallTree / KNN) | [![Stars](https://img.shields.io/github/stars/aravindraju98/chonkychunker?style=flat-square&color=yellow)](https://github.com/aravindraju98/chonkychunker/stargazers) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) |
 | 🛰️ **[rfp-scout](https://github.com/aravindraju98/rfp-scout)** | n8n workflow that triages federal software opportunities with Claude, plus output validation and an eval harness | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) |
